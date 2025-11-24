@@ -1,0 +1,15 @@
+<div class="p-m-4">
+  <h1 class="p-text-center">🚀 Angular 20 PWA with PrimeNG</h1>
+
+  <p-card header="Welcome!">
+    <p>
+      This PWA works offline, caches API calls, and can be installed like an app.
+    </p>
+
+    <button pButton label="Save Offline Data" icon="pi pi-save" (click)="saveData()">Save</button>
+
+    <p *ngIf="saved" class="p-mt-3 p-text-success">
+      ✔ Data saved locally!
+    </p>
+  </p-card>
+</div>

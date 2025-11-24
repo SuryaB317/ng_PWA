@@ -27,7 +27,7 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },"src/offline.html"
             ],
             "styles": [
               "src/styles.scss"
@@ -47,7 +47,8 @@
                   "maximumError": "8kB"
                 }
               ],
-              "outputHashing": "all"
+              "outputHashing": "all",
+              "serviceWorker": "ngsw-config.json"
             },
             "development": {
               "optimization": false,
@@ -85,7 +86,9 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+                 
+              },
+              "src/offline.html"
             ],
             "styles": [
               "src/styles.scss"
@@ -94,5 +97,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "53753d7b-01fa-4543-a336-9a80dd6822bc"
   }
 }
